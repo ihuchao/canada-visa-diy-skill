@@ -16,17 +16,18 @@ jobs:
         python: ["3.10", "3.12"]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python }}
       - run: python -m pip install -e ".[dev]"
       - run: python -m pytest
-      - name: Validate public tree, index and history
-        run: |
-          visa-diy audit . --mode worktree --allowlist PUBLIC_FILES
-          visa-diy audit . --mode index --allowlist PUBLIC_FILES
-          visa-diy audit . --mode history --allowlist PUBLIC_FILES
+      - name: Audit the public worktree
+        run: visa-diy audit . --mode worktree --allowlist PUBLIC_FILES
+      - name: Audit the Git index
+        run: visa-diy audit . --mode index --allowlist PUBLIC_FILES
+      - name: Audit the Git history
+        run: visa-diy audit . --mode history --allowlist PUBLIC_FILES
