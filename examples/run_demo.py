@@ -84,6 +84,7 @@ def demo(root):
         "slot": "Synthetic attachment", "path": prepared, "max_bytes": 40000, "formats": [".pdf"],
         "version": "sample-v1", "expected_version": "sample-v1", "expected_sha256": pdf_hash,
         "original_pages": [1], "visual_review_sha256": pdf_hash,
+        "translation_required": False, "translation_basis": "Synthetic source page is already in English.",
     }]})
     if not check_uploads(root)["ok"]:
         raise RuntimeError("Synthetic attachments did not validate")

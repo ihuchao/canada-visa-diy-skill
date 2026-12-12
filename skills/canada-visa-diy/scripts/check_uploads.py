@@ -81,7 +81,11 @@ def check_uploads(root):
             report.add("confirm", "UPLOAD_ORIGINAL_PAGE_MAP_REQUIRED", index)
         if original & translated and slot.get("official_bilingual") is not True:
             report.add("error", "UPLOAD_SOURCE_TRANSLATION_PAGES_OVERLAP", index)
-        if slot.get("translation_required") is True:
+        translation_required = slot.get("translation_required")
+        translation_basis = slot.get("translation_basis")
+        if type(translation_required) is not bool or not isinstance(translation_basis, str) or not translation_basis.strip():
+            report.add("confirm", "UPLOAD_TRANSLATION_APPLICABILITY_UNCONFIRMED", index)
+        if translation_required is True:
             if not translated:
                 report.add("confirm", "UPLOAD_TRANSLATION_PAGE_MAP_REQUIRED", index)
             proof = entries.get(slot.get("translation_evidence"), {})

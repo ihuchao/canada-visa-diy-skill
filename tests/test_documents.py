@@ -128,3 +128,13 @@ def test_readme_pdf_cli(case, capsys):
     assert '"page_count": 1' in capsys.readouterr().out
     assert main(["pdf", "compare", str(source), str(source)]) == 0
     assert '"visual_differences": []' in capsys.readouterr().out
+
+
+@pytest.mark.parametrize("recorded_flag", [None, False])
+def test_upload_requires_translation_applicability(tmp_path, recorded_flag):
+    case = tmp_path / "synthetic-case"
+    demo(case)
+    data = read_json(case / "State/upload_manifest.json")
+    data["slots"][0].update(translation_required=recorded_flag, translation_basis=None)
+    replace_json(case, "upload_manifest.json", data)
+    assert "UPLOAD_TRANSLATION_APPLICABILITY_UNCONFIRMED" in codes(check_uploads(case))

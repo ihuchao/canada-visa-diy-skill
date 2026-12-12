@@ -10,7 +10,7 @@ Generalized handling patterns from a private case include source/translation pai
 
 ## Verification
 
-See [official sources](skills/canada-visa-diy/references/official-sources.md) for date, channel, scope and applicability. The simulated portal has no real account or payments. 32 local pytest cases passed on Windows/Python 3.12, including the complete synthetic run from initialization to a recoverable READY_FOR_REVIEW. The official skill-creator validator passed. Tests check evidence, formatting, protected PDF types, version checks, privacy catches and human handoff. Agent model comparisons are **NOT EVALUATED**. Live IRCC form automation, OCR/form generation, translation certification, digital signature validation and lossy compression are outside this release.
+See [official sources](skills/canada-visa-diy/references/official-sources.md) for date, channel, scope and applicability. The simulated portal has no real account or payments. 34 local pytest cases passed on Windows/Python 3.12, including the complete synthetic run from initialization to a recoverable READY_FOR_REVIEW. The official skill-creator validator passed. Tests check evidence, formatting, protected PDF types, version checks, privacy catches and human handoff. A single Skill-present synthetic walkthrough reviewed channel ambiguity, asset duplication, refund signs, translation eligibility and payment reconciliation. Its findings prompted an explicit translation-applicability gate and a documented no-retry-before-reconciliation step. Agent model comparisons are **NOT EVALUATED**. Live IRCC form automation, OCR/form generation, translation certification, digital signature validation and lossy compression are outside this release.
 
 ## Publication
 
