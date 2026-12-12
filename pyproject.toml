@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "canada-visa-diy"
-version = "0.1.0"
+version = "0.2.0"
 description = "Local, evidence-led preparation for Canadian visitor visa applications"
 readme = "README.md"
 license = {file = "LICENSE"}

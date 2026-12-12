@@ -1,0 +1,1283 @@
+[
+  {
+    "id": "visitor",
+    "title": "访客签证概览",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/visitor-visa.html",
+    "description": "确认旅行证件和访客签证的用途",
+    "tasks": [
+      "apply"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "apply",
+    "title": "按目的申请",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html",
+    "description": "选择实际目的并读取对应材料和申请方式",
+    "tasks": [
+      "apply"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "accounts",
+    "title": "账户选择器",
+    "provider": "IRCC",
+    "source_type": "official_service",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/ircc-accounts.html",
+    "description": "按申请类别查找账户入口",
+    "tasks": [
+      "login"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "portal-new",
+    "title": "新版门户资格",
+    "provider": "IRCC",
+    "source_type": "official_service",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/online-account.html",
+    "description": "复核成年、首次申请、独自申请和无代表条件",
+    "tasks": [
+      "login"
+    ],
+    "application_channels": [
+      "PORTAL_NEW"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "portal",
+    "title": "普通门户",
+    "provider": "IRCC",
+    "source_type": "official_service",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/portal-application-process.html",
+    "description": "核实适用类别、邀请码和登录流程",
+    "tasks": [
+      "login"
+    ],
+    "application_channels": [
+      "PORTAL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "secure",
+    "title": "安全账户",
+    "provider": "IRCC",
+    "source_type": "official_service",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/account.html",
+    "description": "依指定通道选择登录方式",
+    "tasks": [
+      "login"
+    ],
+    "application_channels": [
+      "SECURE_ACCOUNT"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "fees",
+    "title": "官费表",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+    "description": "按人数和豁免条件查访客及采集费用",
+    "tasks": [
+      "fees"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "times",
+    "title": "处理时间",
+    "provider": "IRCC",
+    "source_type": "official_service",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html",
+    "description": "选类别及申请地点查看估计时长",
+    "tasks": [
+      "status"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "status",
+    "title": "审理状态",
+    "provider": "IRCC",
+    "source_type": "official_service",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-status.html",
+    "description": "按申请类型定位状态查询服务",
+    "tasks": [
+      "status"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "contact",
+    "title": "联系中心",
+    "provider": "IRCC",
+    "source_type": "official_service",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc.html",
+    "description": "按问题选择联系途径",
+    "tasks": [
+      "support"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "webform",
+    "title": "网上表单",
+    "provider": "IRCC",
+    "source_type": "official_service",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/web-form.html",
+    "description": "报告技术问题或按指引补交材料",
+    "tasks": [
+      "support"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "combine",
+    "title": "单栏多文件",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1160&top=23",
+    "description": "确认合并方法及最后一次上传的覆盖效果",
+    "tasks": [
+      "uploads"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "missing",
+    "title": "材料暂缺",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1323&top=4",
+    "description": "核对缺件说明、尝试获取的证据和时限",
+    "tasks": [
+      "uploads"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "portal-followup",
+    "title": "门户补件",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1624&top=38",
+    "description": "收到请求后从申请状态进入补件流程",
+    "tasks": [
+      "followup"
+    ],
+    "application_channels": [
+      "PORTAL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "requested",
+    "title": "统一补件指南",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/submit-requested-information-documents.html",
+    "description": "按信件渠道核对上传及最终发送状态",
+    "tasks": [
+      "followup"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "biometrics",
+    "title": "生物识别概览",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics.html",
+    "description": "查询适用人群与采集步骤",
+    "tasks": [
+      "bil"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "validity",
+    "title": "临时居民采集有效期",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics/when-to-give-temporary-residence.html",
+    "description": "查看既有采集有效性和到期查询工具",
+    "tasks": [
+      "bil"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "vac",
+    "title": "签证中心查询",
+    "provider": "IRCC",
+    "source_type": "official_service",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/offices/find-visa-application-centre.html",
+    "description": "按所在地查获授权的中心",
+    "tasks": [
+      "bil"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "photo",
+    "title": "访客照片规格",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html",
+    "description": "仅在要求对应照片时核对时效、画幅和头部尺寸",
+    "tasks": [
+      "documents"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "vfs",
+    "title": "中国服务首页",
+    "provider": "VFS Global China",
+    "source_type": "official_service",
+    "url": "https://visa.vfsglobal.com/chn/en/can",
+    "description": "查阅当地通知及服务调整",
+    "tasks": [
+      "bil"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "booking",
+    "title": "生物识别预约",
+    "provider": "VFS Global China",
+    "source_type": "official_service",
+    "url": "https://visa.vfsglobal.com/chn/en/can/book-an-appointment",
+    "description": "预约、改期或取消并核对同意书下载位置",
+    "tasks": [
+      "bil"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "bring",
+    "title": "到场文件及同意书",
+    "provider": "VFS Global China",
+    "source_type": "official_service",
+    "url": "https://visa.vfsglobal.com/chn/en/can/attend-centre/what-to-bring",
+    "description": "分别打开VFS和PIPL表格并核对版本",
+    "tasks": [
+      "bil"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "visit",
+    "title": "到场流程",
+    "provider": "VFS Global China",
+    "source_type": "official_service",
+    "url": "https://visa.vfsglobal.com/chn/en/can/attend-centre/what-happens-at-centre",
+    "description": "核对本人到场及采集当天文件",
+    "tasks": [
+      "bil"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "passport",
+    "title": "护照递送",
+    "provider": "VFS Global China",
+    "source_type": "official_service",
+    "url": "https://visa.vfsglobal.com/chn/en/can/passport-submission",
+    "description": "收到本人递护照通知后选择现场或快递",
+    "tasks": [
+      "passport"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "tracking",
+    "title": "护照流转",
+    "provider": "VFS Global China",
+    "source_type": "official_service",
+    "url": "https://visa.vfsglobal.com/chn/en/can/track-application",
+    "description": "查询已交中心的护照流转",
+    "tasks": [
+      "status"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "faq",
+    "title": "中国中心问答",
+    "provider": "VFS Global China",
+    "source_type": "official_service",
+    "url": "https://visa.vfsglobal.com/chn/en/can/faq",
+    "description": "核对服务范围与常见办理问题",
+    "tasks": [
+      "bil"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "nia",
+    "title": "出入境记录",
+    "provider": "国家移民管理局",
+    "source_type": "official_service",
+    "url": "https://s.nia.gov.cn/",
+    "description": "业务查询中的本人出入境记录",
+    "tasks": [
+      "travel-history"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": true,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "insurance",
+    "title": "社保公共服务",
+    "provider": "人社公共服务",
+    "source_type": "official_service",
+    "url": "https://si.12333.gov.cn/",
+    "description": "通过社保查询定位年度权益单，首页正文待人工复核",
+    "tasks": [
+      "insurance"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": true,
+    "live_check_required": true,
+    "last_verified": null,
+    "verification_status": "MANUAL_REVIEW_REQUIRED"
+  },
+  {
+    "id": "etax",
+    "title": "自然人电子税务局",
+    "provider": "国家税务总局",
+    "source_type": "official_service",
+    "url": "https://etax.chinatax.gov.cn/",
+    "description": "实名办税入口，首页未能读取，使用税务机关指南核对",
+    "tasks": [
+      "tax"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": true,
+    "live_check_required": true,
+    "last_verified": null,
+    "verification_status": "MANUAL_REVIEW_REQUIRED"
+  },
+  {
+    "id": "tax",
+    "title": "税务总局",
+    "provider": "国家税务总局",
+    "source_type": "official_service",
+    "url": "https://www.chinatax.gov.cn/",
+    "description": "查官方办税说明及地方入口",
+    "tasks": [
+      "tax"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "bank",
+    "title": "中国银行",
+    "provider": "中国银行",
+    "source_type": "official_service",
+    "url": "https://www.boc.cn/",
+    "description": "定位个人银行和手机银行服务",
+    "tasks": [
+      "funds"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "fund",
+    "title": "理财通持有明细",
+    "provider": "腾讯理财通",
+    "source_type": "official_service",
+    "url": "https://qian.tenpay.com/appfund/v1/vip/privileges/prove.shtml",
+    "description": "核证明时点、身份验证与邮件交付",
+    "tasks": [
+      "funds"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "chsi",
+    "title": "学信网",
+    "provider": "学信网",
+    "source_type": "official_service",
+    "url": "https://www.chsi.com.cn/",
+    "description": "查学信档案入口",
+    "tasks": [
+      "education"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "reports",
+    "title": "学信在线验证",
+    "provider": "学信网",
+    "source_type": "official_service",
+    "url": "https://www.chsi.com.cn/xlcx/bgcx.jsp",
+    "description": "选择报告类型或核对报告真伪",
+    "tasks": [
+      "education"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "events",
+    "title": "备案活动指导",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/business/bring-business-guests/organize-international-event-canada.html",
+    "description": "核对主办方发放活动码与收集申请号的职责",
+    "tasks": [
+      "conference"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "organizer",
+    "title": "当届会议示例",
+    "provider": "AAAI",
+    "source_type": "institutional_guidance",
+    "url": "https://aaai.org/conference/aaai/aaai-27/visa-letters-of-invitation/",
+    "description": "查邀请函、注册要求及提交后报备说明",
+    "tasks": [
+      "conference"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "china",
+    "title": "中国地区清单",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://ircc.canada.ca/english/pdf/kits/forms/imm5884e.pdf",
+    "description": "匹配访客类别、语言与地区补充表",
+    "tasks": [
+      "documents"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "guide",
+    "title": "纸质申请指南",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/guide-5256-applying-visitor-visa-temporary-resident-visa.html",
+    "description": "核纸质申请条件、翻译和签字",
+    "tasks": [
+      "documents"
+    ],
+    "application_channels": [
+      "PAPER"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "education-form",
+    "title": "教育就业旅行表",
+    "provider": "IRCC",
+    "source_type": "official_service",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/imm0104.html",
+    "description": "下载适用的IMM表格并使用指定阅读器",
+    "tasks": [
+      "documents"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "languages",
+    "title": "文件语言",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=018",
+    "description": "核译件、宣誓与核证副本",
+    "tasks": [
+      "translation"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "limits",
+    "title": "上传上限",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://ircc.canada.ca/ENGLISH/helpcentre/answer.asp?qnum=1123&top=23",
+    "description": "按账户核一般上限并复核具体栏",
+    "tasks": [
+      "uploads"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "size",
+    "title": "缩小附件",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1213",
+    "description": "核可用的减容方式和清晰度",
+    "tasks": [
+      "uploads"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "reader",
+    "title": "PDF兼容性",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://ircc.canada.ca/English/helpcentre/answer.asp?qnum=660&top=23",
+    "description": "排查浏览器打不开的动态表单",
+    "tasks": [
+      "pdf"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "give",
+    "title": "采集步骤",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics/how-to-give.html",
+    "description": "核费用、指示信与采集顺序",
+    "tasks": [
+      "bil"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "where",
+    "title": "采集地点和期限",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics/where-to-give.html",
+    "description": "查询预约与无法按期采集的处理",
+    "tasks": [
+      "bil"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "after",
+    "title": "申请后续",
+    "provider": "IRCC",
+    "source_type": "official_rule",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/after-apply-next-steps.html",
+    "description": "核对申请处理与递交护照通知",
+    "tasks": [
+      "status"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "leave",
+    "title": "高校准假示例",
+    "provider": "CUHK-Shenzhen",
+    "source_type": "institutional_guidance",
+    "url": "https://gs.cuhk.edu.cn/en/page/339",
+    "description": "核对学籍类别和校内审批要求",
+    "tasks": [
+      "education"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "deposit",
+    "title": "存款证明",
+    "provider": "中国银行",
+    "source_type": "official_service",
+    "url": "https://www.boc.cn/pbservice/pb1/200807/t20080716_778.html",
+    "description": "核银行网点材料、冻结和提前解冻",
+    "tasks": [
+      "funds"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "tax-guide",
+    "title": "纳税记录开具",
+    "provider": "上海税务",
+    "source_type": "official_service",
+    "url": "https://shanghai.chinatax.gov.cn/bsfw/nszx/hdfk/202305/t467109.html",
+    "description": "查手机端开具、预览及保存步骤",
+    "tasks": [
+      "tax"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "insurance-local",
+    "title": "地方权益单指南",
+    "provider": "罗江区政府",
+    "source_type": "official_service",
+    "url": "https://luojiang.gov.cn/gk/cdgk/fdzdgknr/zdmsxx/shjc/ss/1574156.htm",
+    "description": "通过地方公开说明核对电子社保卡入口",
+    "tasks": [
+      "insurance"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "new-login",
+    "title": "新版直接登录",
+    "provider": "IRCC",
+    "source_type": "official_service",
+    "url": "https://ircc-services.canada.ca/cxp/s/login/?c__LanguageCode=en&language=en_CA",
+    "description": "官方资格页指向的登录地址，动态登录界面待本人确认",
+    "tasks": [
+      "login"
+    ],
+    "application_channels": [
+      "PORTAL_NEW"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": true,
+    "live_check_required": true,
+    "last_verified": null,
+    "verification_status": "MANUAL_REVIEW_REQUIRED"
+  },
+  {
+    "id": "centres",
+    "title": "中国中心目录",
+    "provider": "VFS Global China",
+    "source_type": "official_service",
+    "url": "https://visa.vfsglobal.com/chn/en/can/attend-centre",
+    "description": "选择城市后查看地址和营业时间",
+    "tasks": [
+      "bil"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "charges",
+    "title": "服务价目",
+    "provider": "VFS Global China",
+    "source_type": "official_service",
+    "url": "https://visa.vfsglobal.com/chn/en/can/service-charges",
+    "description": "按生效日期及服务类别核费用",
+    "tasks": [
+      "passport"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "nia-guide",
+    "title": "电子出入境文件",
+    "provider": "国家移民管理局",
+    "source_type": "official_service",
+    "url": "https://www.nia.gov.cn/n794014/n1050181/n1050489/c1066309/content.html",
+    "description": "核电子签名及本人查询范围",
+    "tasks": [
+      "travel-history"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "report-guide",
+    "title": "学信报告申请",
+    "provider": "学信网",
+    "source_type": "official_service",
+    "url": "https://www.chsi.com.cn/xlcx/rhsq.jsp",
+    "description": "区分中文版与英文翻译件办理入口",
+    "tasks": [
+      "education"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "insurance-guide",
+    "title": "权益记录办事指南",
+    "provider": "人社公共服务",
+    "source_type": "official_service",
+    "url": "https://12333.gov.cn/rsbggfwwt/api/itemLibrary/category/getBasicInfosKstb?basicInfosId=179f52351b6f32d36f0cf024d62a414d&limit=10&page=1",
+    "description": "查线上与窗口途径",
+    "tasks": [
+      "insurance"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "property",
+    "title": "不动产登记资料查询",
+    "provider": "沁水县政府",
+    "source_type": "official_service",
+    "url": "https://xxgk.qinshui.gov.cn/xzf/qszrzyj/fdzdgknr/gzdt/202312/t20231208_1899993.shtml",
+    "description": "核权利人可查范围及证明条件",
+    "tasks": [
+      "documents"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "community",
+    "title": "开源会议工作流",
+    "provider": "Yuwangzhi",
+    "source_type": "community_experience",
+    "url": "https://github.com/Yuwangzhi/canada-conference-visa-skill/tree/5f25aa292183ca9bd74cbefa759530bfc227c40e",
+    "description": "固定版本的会议、资助、材料复核经验",
+    "tasks": [
+      "conference"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": false,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "observations",
+    "title": "匿名案例复盘",
+    "provider": "Canada Visa DIY",
+    "source_type": "local_case_observation",
+    "url": "./common-pitfalls.md",
+    "description": "本地附件版本及动态表单经验",
+    "tasks": [
+      "pdf"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "ALL"
+    ],
+    "requires_login": false,
+    "live_check_required": false,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "collective",
+    "title": "集体户口管理示例",
+    "provider": "中国社会科学院大学",
+    "source_type": "institutional_guidance",
+    "url": "https://bwc.ucass.edu.cn/hjgl/c_czrkdjk_gl.htm",
+    "description": "按学校核实登记卡借用条件和归还手续",
+    "tasks": [
+      "documents"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "transcript",
+    "title": "院校证明示例",
+    "provider": "CUHK-Shenzhen",
+    "source_type": "institutional_guidance",
+    "url": "https://gs.cuhk.edu.cn/page/243",
+    "description": "查看正式成绩单与学习状态证明办理方式",
+    "tasks": [
+      "education"
+    ],
+    "application_channels": [
+      "ALL"
+    ],
+    "applicable_regions": [
+      "CN"
+    ],
+    "requires_login": false,
+    "live_check_required": true,
+    "last_verified": "2026-12-12",
+    "verification_status": "VERIFIED"
+  }
+]

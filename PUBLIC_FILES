@@ -7,6 +7,7 @@ PUBLIC_FILES
 README.md
 README.zh-CN.md
 SECURITY.md
+check_resources.py
 evals/README.md
 examples/run_demo.py
 examples/synthetic-portal.json
@@ -17,15 +18,24 @@ skills/canada-visa-diy/agents/openai.yaml
 skills/canada-visa-diy/assets/application-facts.template.md
 skills/canada-visa-diy/assets/biometrics-print.template.md
 skills/canada-visa-diy/assets/case-state.template.json
+skills/canada-visa-diy/assets/conference-checklist.template.md
 skills/canada-visa-diy/assets/document-checklist.template.md
+skills/canada-visa-diy/assets/employment-income.template.md
 skills/canada-visa-diy/assets/explanation-letter.template.md
 skills/canada-visa-diy/assets/itinerary-budget.template.md
+skills/canada-visa-diy/assets/missing-document.template.md
+skills/canada-visa-diy/assets/parent-sponsorship.template.md
+skills/canada-visa-diy/assets/source-of-funds.template.md
 skills/canada-visa-diy/assets/student-research.template.md
+skills/canada-visa-diy/assets/supervisor-funding.template.md
 skills/canada-visa-diy/assets/supervisor-leave.template.md
 skills/canada-visa-diy/assets/translation.template.json
 skills/canada-visa-diy/assets/upload-manifest.template.json
 skills/canada-visa-diy/references/biometrics-and-vfs.md
 skills/canada-visa-diy/references/case-state.md
+skills/canada-visa-diy/references/common-pitfalls.md
+skills/canada-visa-diy/references/community-resources.md
+skills/canada-visa-diy/references/conference-travel.md
 skills/canada-visa-diy/references/document-acquisition-cn.md
 skills/canada-visa-diy/references/document-translation.md
 skills/canada-visa-diy/references/financial-evidence.md
@@ -33,6 +43,7 @@ skills/canada-visa-diy/references/ircc-channel-selection.md
 skills/canada-visa-diy/references/official-sources.md
 skills/canada-visa-diy/references/portal-workflow.md
 skills/canada-visa-diy/references/post-submission.md
+skills/canada-visa-diy/references/resource-index.json
 skills/canada-visa-diy/references/student-and-research-status.md
 skills/canada-visa-diy/scripts/__init__.py
 skills/canada-visa-diy/scripts/application.py
@@ -49,4 +60,5 @@ tests/conftest.py
 tests/test_case.py
 tests/test_documents.py
 tests/test_privacy.py
+tests/test_resources.py
 tests/test_skill.py

@@ -14,6 +14,15 @@ flowchart LR
   E --> F[按官方凭证恢复进度]
 ```
 
+## 常用办理入口
+
+[申请准备](skills/canada-visa-diy/references/ircc-channel-selection.md) → [原始材料获取](skills/canada-visa-diy/references/document-acquisition-cn.md) → [译件及PDF处理](skills/canada-visa-diy/references/document-translation.md) → [在线申请](skills/canada-visa-diy/references/portal-workflow.md) → [指纹采集](skills/canada-visa-diy/references/biometrics-and-vfs.md) → [申请进度及护照递送](skills/canada-visa-diy/references/post-submission.md)
+
+- IRCC · [申请](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html) · [登录](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/ircc-accounts.html) · [官费](https://ircc.canada.ca/english/information/fees/fees.asp) · [审理时间](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html) · [Web表单](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/web-form.html)
+- VFS China · [预约](https://visa.vfsglobal.com/chn/en/can/book-an-appointment) · [到场清单](https://visa.vfsglobal.com/chn/en/can/attend-centre/what-to-bring) · [护照递送](https://visa.vfsglobal.com/chn/en/can/passport-submission)
+- 中国大陆 · [出入境](https://s.nia.gov.cn/) · [个税](https://etax.chinatax.gov.cn/) · [社保](https://si.12333.gov.cn/) · [学籍](https://www.chsi.com.cn/xlcx/bgcx.jsp)
+- [社区经验与出处](skills/canada-visa-diy/references/community-resources.md) · [参会](skills/canada-visa-diy/references/conference-travel.md) · [资源索引与核验状态](skills/canada-visa-diy/references/resource-index.json)
+
 ## 安装及开始
 
 安装 Python 3.10+ 和 Git。在项目根目录创建虚拟环境，使用 PowerShell 的 `.\.venv\Scripts\Activate.ps1`，或 macOS/Linux 的 `. .venv/bin/activate` 激活。之后运行以下命令。

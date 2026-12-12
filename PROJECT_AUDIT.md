@@ -1,5 +1,15 @@
 # Project audit
 
+## 0.2.0 · Knowledge and Resource Integration
+
+Baseline commit `0882f6c7699ea5561c9d594fcc3b0c9893b15ce1`. Rechecked the [upstream Skill, license and four guides](https://github.com/Yuwangzhi/canada-conference-visa-skill/tree/5f25aa292183ca9bd74cbefa759530bfc227c40e) on 2026-12-12. The original local case and PDF tools already cover preparation, review and recovery. The missing pieces were scoped external discovery, conference-specific evidence checks and exception handling. The new guides and templates independently express those workflows. No third-party assets, code or template text were imported.
+
+The [index](skills/canada-visa-diy/references/resource-index.json) has 61 entries. Compared by normalized destination with the prior guides, IRCC accounts for 31 entries (14 additions), VFS China 9 (7 additions) and mainland services and documentation 15 (11 additions). Four institutional examples, one community reference and one local observation are separate. The New Portal target was confirmed from the official sign-in link but its dynamic screen needs review. The national social insurance and individual tax portals also require manual review. Their public instruction pages provide alternative guidance. The optional conference transport probe reached the IRCC event page and flagged the organizer and repository for review. Both were reviewed independently through public content and the pinned checkout.
+
+Local verification covered 45 tests, Skill validation and a synthetic case restored at READY_FOR_REVIEW. The release candidate uses an explicit 64-file text allowlist. Public CI runs offline resource assertions. Live availability and the contents of personalized accounts are outside those assertions.
+
+## 0.1.0 · Initial release record
+
 Canada Visa DIY Skill v0.1.0. A local-first toolchain for self-service visitor visa applicants, including evidence preparation, current portal review and case recovery.
 
 ## Reference review

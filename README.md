@@ -16,6 +16,15 @@ flowchart LR
   H --> S[Official receipts and case state]
 ```
 
+## Essential Resources
+
+[Plan](skills/canada-visa-diy/references/ircc-channel-selection.md) → [Collect](skills/canada-visa-diy/references/document-acquisition-cn.md) → [Translate/PDF](skills/canada-visa-diy/references/document-translation.md) → [Apply](skills/canada-visa-diy/references/portal-workflow.md) → [Biometrics](skills/canada-visa-diy/references/biometrics-and-vfs.md) → [Status/passport](skills/canada-visa-diy/references/post-submission.md)
+
+- IRCC · [Apply](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html) · [Accounts](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/ircc-accounts.html) · [Fees](https://ircc.canada.ca/english/information/fees/fees.asp) · [Processing-times](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html) · [Web-form](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/web-form.html)
+- VFS China · [Appointments](https://visa.vfsglobal.com/chn/en/can/book-an-appointment) · [Checklist](https://visa.vfsglobal.com/chn/en/can/attend-centre/what-to-bring) · [Passport](https://visa.vfsglobal.com/chn/en/can/passport-submission)
+- Mainland China · [Travel-history](https://s.nia.gov.cn/) · [Tax](https://etax.chinatax.gov.cn/) · [Insurance](https://si.12333.gov.cn/) · [Education](https://www.chsi.com.cn/xlcx/bgcx.jsp)
+- [Community sources](skills/canada-visa-diy/references/community-resources.md) · [Conferences](skills/canada-visa-diy/references/conference-travel.md) · [Resource index and verification status](skills/canada-visa-diy/references/resource-index.json)
+
 ## Install
 
 Requirements: Python 3.10+ and Git. From the repository root, use a dedicated environment.
