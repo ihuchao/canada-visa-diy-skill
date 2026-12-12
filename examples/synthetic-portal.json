@@ -1,0 +1,12 @@
+{
+  "label": "SYNTHETIC / SAMPLE",
+  "channel": "PORTAL_NEW",
+  "screen": "Reason for visit",
+  "fields": {
+    "demo.purpose": {"fact": "purpose", "editable": true},
+    "demo.name": {"fact": "applicant_name", "editable": true},
+    "demo.background": {"fact": "background", "editable": false}
+  },
+  "next_screen": "Review Application",
+  "handoff": ["agree", "sign", "pay", "submit"]
+}

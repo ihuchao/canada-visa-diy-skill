@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "slots": [{
+    "slot": "REPLACE_WITH_LIVE_SLOT_LABEL",
+    "required": true,
+    "max_bytes": null,
+    "formats": [],
+    "path": null,
+    "version": null,
+    "expected_version": null,
+    "expected_sha256": null,
+    "original_required": true,
+    "original_pages": [],
+    "translation_required": false,
+    "translation_pages": [],
+    "official_bilingual": false,
+    "translation_evidence": null,
+    "special_form_allowed": false,
+    "special_form_review": null,
+    "visual_review_sha256": null
+  }]
+}

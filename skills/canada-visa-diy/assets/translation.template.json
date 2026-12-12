@@ -1,0 +1,15 @@
+{
+  "adapter": "bank",
+  "label": "WORKING TRANSLATION",
+  "pages": [{
+    "rows": 1,
+    "columns": 1,
+    "source": [[{"kind": "blank", "value": ""}]],
+    "translation": [[{"kind": "blank", "value": ""}]],
+    "source_order": [],
+    "translation_order": [],
+    "source_spans": [],
+    "translation_spans": []
+  }],
+  "totals": []
+}

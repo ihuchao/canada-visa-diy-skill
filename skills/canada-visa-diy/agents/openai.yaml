@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canada Visa DIY"
+  short_description: "Prepare and review a Canadian visitor visa case"
+  default_prompt: "Use $canada-visa-diy to review my private visitor visa case."

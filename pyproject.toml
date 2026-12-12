@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canada-visa-diy"
+version = "0.1.0"
+description = "Local, evidence-led preparation for Canadian visitor visa applications"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["pypdf>=6,<7", "pypdfium2>=4.30,<6", "Pillow>=10,<13", "jsonschema>=4.19,<5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "PyYAML>=6,<7"]
+
+[project.scripts]
+visa-diy = "canada_visa_diy.cli:main"
+
+[tool.setuptools]
+packages = ["canada_visa_diy"]
+package-dir = {canada_visa_diy = "skills/canada-visa-diy/scripts"}
+
+[tool.setuptools.package-data]
+canada_visa_diy = ["*.schema.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
